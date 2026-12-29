@@ -1,0 +1,9 @@
+{
+  "name": "ksense-healthcare-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "run": "node --env-file=.env src/index.js",
+    "test": "node --test"
+  }
+}
